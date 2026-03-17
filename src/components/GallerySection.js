@@ -11,7 +11,7 @@ const slides = [
     title: "Rose Garden Wedding",
   },
   {
-    src: "https://images.unsplash.com/photo-1571115764595-644a1f56a55c?auto=format&fit=crop&w=1400&q=80",
+    src: "https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=1400&q=80",
     title: "Golden Birthday Glow",
   },
   {
